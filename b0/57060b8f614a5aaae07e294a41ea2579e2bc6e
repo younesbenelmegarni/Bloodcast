@@ -1,0 +1,19 @@
+native/mac/settings_mac.m
+  s_22c38cb4ec97b4::t_6e169b2e77fb35 236-237,1946
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b057060b8f614a5aaae07e294a41ea2579e2bc6e",
+  "prompts": {},
+  "sessions": {
+    "s_22c38cb4ec97b4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_22c38cb4ec97b4",
+        "model": "unknown"
+      },
+      "human_author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
