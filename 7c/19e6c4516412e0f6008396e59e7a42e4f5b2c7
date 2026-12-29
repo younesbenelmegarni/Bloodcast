@@ -1,0 +1,30 @@
+CHANGELOG.md
+  h_f49e8c20353740 9
+art.blood
+  h_f49e8c20353740 47-48,115-117,121-143,161,168,201,204
+main.blood
+  h_f49e8c20353740 294-301,633
+native.blood
+  h_f49e8c20353740 198
+native/linux/theme.c
+  h_f49e8c20353740 85-87
+native/mac/bloodcast_mac.m
+  h_f49e8c20353740 1943-1944,2233,2256,2397-2430
+palette.blood
+  h_f49e8c20353740 488-489
+tests/unit/glass_tests.blood
+  h_f49e8c20353740 322-339
+view.blood
+  h_f49e8c20353740 210,278,987
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c19e6c4516412e0f6008396e59e7a42e4f5b2c7",
+  "prompts": {},
+  "humans": {
+    "h_f49e8c20353740": {
+      "author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
