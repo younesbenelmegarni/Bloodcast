@@ -1,0 +1,136 @@
+CHANGELOG.md
+  h_f49e8c20353740 6,9
+art.blood
+  h_f49e8c20353740 170,213
+docs/guide.md
+  h_f49e8c20353740 17,26
+languages/ar.po
+  h_f49e8c20353740 4363-4382
+languages/bg.po
+  h_f49e8c20353740 4203-4222
+languages/bn.po
+  h_f49e8c20353740 4209-4228
+languages/ca.po
+  h_f49e8c20353740 4201-4220
+languages/cs.po
+  h_f49e8c20353740 4242-4261
+languages/da.po
+  h_f49e8c20353740 4202-4221
+languages/de.po
+  h_f49e8c20353740 4201-4220
+languages/el.po
+  h_f49e8c20353740 4206-4225
+languages/es-419.po
+  h_f49e8c20353740 4201-4220
+languages/es.po
+  h_f49e8c20353740 4201-4220
+languages/fi.po
+  h_f49e8c20353740 4212-4231
+languages/fr-CA.po
+  h_f49e8c20353740 4201-4220
+languages/fr.po
+  h_f49e8c20353740 4201-4220
+languages/gu.po
+  h_f49e8c20353740 4203-4222
+languages/he.po
+  h_f49e8c20353740 4253-4272
+languages/hi.po
+  h_f49e8c20353740 4209-4228
+languages/hr.po
+  h_f49e8c20353740 4241-4260
+languages/hu.po
+  h_f49e8c20353740 4201-4220
+languages/id.po
+  h_f49e8c20353740 4161-4180
+languages/it.po
+  h_f49e8c20353740 4201-4220
+languages/ja.po
+  h_f49e8c20353740 4183-4202
+languages/kk.po
+  h_f49e8c20353740 4201-4220
+languages/kn.po
+  h_f49e8c20353740 4207-4226
+languages/ko.po
+  h_f49e8c20353740 4161-4180
+languages/lt.po
+  h_f49e8c20353740 4241-4260
+languages/ml.po
+  h_f49e8c20353740 4208-4227
+languages/mr.po
+  h_f49e8c20353740 4208-4227
+languages/ms.po
+  h_f49e8c20353740 4168-4187
+languages/nb.po
+  h_f49e8c20353740 4204-4223
+languages/nl.po
+  h_f49e8c20353740 4202-4221
+languages/or.po
+  h_f49e8c20353740 4211-4230
+languages/pa.po
+  h_f49e8c20353740 4211-4230
+languages/pl.po
+  h_f49e8c20353740 4241-4260
+languages/pt-BR.po
+  h_f49e8c20353740 4201-4220
+languages/pt-PT.po
+  h_f49e8c20353740 4201-4220
+languages/ro.po
+  h_f49e8c20353740 4241-4260
+languages/ru.po
+  h_f49e8c20353740 4241-4260
+languages/sk.po
+  h_f49e8c20353740 4241-4260
+languages/sl.po
+  h_f49e8c20353740 4282-4301
+languages/sv.po
+  h_f49e8c20353740 4202-4221
+languages/ta.po
+  h_f49e8c20353740 4202-4221
+languages/te.po
+  h_f49e8c20353740 4202-4221
+languages/th.po
+  h_f49e8c20353740 4169-4188
+languages/tr.po
+  h_f49e8c20353740 4201-4220
+languages/uk.po
+  h_f49e8c20353740 4241-4260
+languages/ur.po
+  h_f49e8c20353740 4211-4230
+languages/vi.po
+  h_f49e8c20353740 4162-4181
+languages/zh-HK.po
+  h_f49e8c20353740 4161-4180
+languages/zh-Hans.po
+  h_f49e8c20353740 4183-4202
+languages/zh-Hant.po
+  h_f49e8c20353740 4162-4181
+native.blood
+  h_f49e8c20353740 245
+palette.blood
+  h_f49e8c20353740 492-495,544-546,629-630,657,1820,1836-1841,1844-1861,2194
+prefs.blood
+  h_f49e8c20353740 14,51-52,438-441
+selfcheck.blood
+  h_f49e8c20353740 57
+settings.blood
+  h_f49e8c20353740 173-174,432-437,591-605,649,1031
+shape.blood
+  h_f49e8c20353740 20-59,87
+tests/unit/glass_tests.blood
+  h_f49e8c20353740 289-291,299
+tests/unit/shape_tests.blood
+  h_f49e8c20353740 14,157,159,162,166-204
+view.blood
+  h_f49e8c20353740 756,1215-1216,1222,1224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e2eec2f639f6ddc1c17b3f8e1802e2c9f107bc44",
+  "prompts": {},
+  "humans": {
+    "h_f49e8c20353740": {
+      "author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
