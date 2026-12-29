@@ -1,0 +1,31 @@
+CHANGELOG.md
+  s_ccba02744d3813::t_4e70379c4cab42 9
+apps.blood
+  s_ccba02744d3813::t_0e0e64e26397fa 30-31
+native.blood
+  s_ccba02744d3813::t_9e34a36f637e89 264
+shape.blood
+  s_ccba02744d3813::t_b601b78489722a 6-7,102,109-115,118-119,125
+tests/unit/apps_tests.blood
+  s_ccba02744d3813::t_2c1739d7caa9f7 389,393,396,417-418,435
+tests/unit/shape_tests.blood
+  s_ccba02744d3813::t_a2f368d2a859e5 44,131
+view.blood
+  s_ccba02744d3813::t_0e177300a92090 626,782,793,1233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eaf356585a33ad1a41d5966914a4fb7d27a93f79",
+  "prompts": {},
+  "sessions": {
+    "s_ccba02744d3813": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_ccba02744d3813",
+        "model": "unknown"
+      },
+      "human_author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
