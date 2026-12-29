@@ -1,0 +1,19 @@
+view.blood
+  s_f0c66594153e00::t_b8c1381ec1a091 738-740
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf2ba0c99f19518fb1c9efe7bc05d397db90c9d9",
+  "prompts": {},
+  "sessions": {
+    "s_f0c66594153e00": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_f0c66594153e00",
+        "model": "unknown"
+      },
+      "human_author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
