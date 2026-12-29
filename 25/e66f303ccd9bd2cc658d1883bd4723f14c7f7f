@@ -1,0 +1,25 @@
+art.blood
+  s_2ea90337cf6ae1::t_ebcd9c5328c314 190,222-223,405
+palette.blood
+  s_2ea90337cf6ae1::t_95ae039549eb38 54,58,63-64
+tests/unit/look_tests.blood
+  s_2ea90337cf6ae1::t_29f90f58dc5a13 136-154
+view.blood
+  s_2ea90337cf6ae1::t_b88ff1542d3456 734-735,970-977,979
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "25e66f303ccd9bd2cc658d1883bd4723f14c7f7f",
+  "prompts": {},
+  "sessions": {
+    "s_2ea90337cf6ae1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_2ea90337cf6ae1",
+        "model": "unknown"
+      },
+      "human_author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
