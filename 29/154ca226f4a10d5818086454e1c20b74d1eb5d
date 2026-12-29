@@ -1,0 +1,38 @@
+CHANGELOG.md
+  h_f49e8c20353740 7
+main.blood
+  h_f49e8c20353740 363-367
+native.blood
+  h_f49e8c20353740 199
+native/linux/theme.c
+  h_f49e8c20353740 87-88
+native/mac/bloodcast_mac.m
+  h_f49e8c20353740 59,301,309-317,335,346,358-368
+native/mac/settings_mac.m
+  h_f49e8c20353740 236-239,1946-1951,2182-2187,2233-2234,2611
+native/mac/shared.h
+  h_f49e8c20353740 32-35
+native/opening.inc
+  h_f49e8c20353740 826-827
+palette.blood
+  h_f49e8c20353740 490-491
+prefs.blood
+  h_f49e8c20353740 14,51
+settings.blood
+  h_f49e8c20353740 171,546,622,625
+tests/native/stand_ins.inc
+  h_f49e8c20353740 13-14
+tests/unit/glass_tests.blood
+  h_f49e8c20353740 284,288-289,297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "29154ca226f4a10d5818086454e1c20b74d1eb5d",
+  "prompts": {},
+  "humans": {
+    "h_f49e8c20353740": {
+      "author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
