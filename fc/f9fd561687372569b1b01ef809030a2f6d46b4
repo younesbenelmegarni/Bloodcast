@@ -1,0 +1,22 @@
+inside.blood
+  h_f49e8c20353740 1-2,16,22-23,43-48
+native/mac/panes.m
+  h_f49e8c20353740 1-70
+panes.blood
+  h_f49e8c20353740 1-100
+sources_mac.blood
+  h_f49e8c20353740 121,123,130,142
+tests/unit/panes_tests.blood
+  h_f49e8c20353740 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fcf9fd561687372569b1b01ef809030a2f6d46b4",
+  "prompts": {},
+  "humans": {
+    "h_f49e8c20353740": {
+      "author": "younesbenelmegarni <younes.benelmegarnii@gmail.com>"
+    }
+  }
+}
